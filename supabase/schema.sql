@@ -395,9 +395,9 @@ create policy "Order items visíveis para donos e admins"
 -- ============================================================
 -- Após rodar este schema, crie um usuário pelo painel do Supabase:
 -- 1. Vá em Authentication > Users > Add User
--- 2. Email: admin@ameicosmeticos.com.br  Senha: admin123
+-- 2. Email: othonsantanaoficial@gmail.com  Senha: rh336699
 -- 3. Depois rode o SQL abaixo para promover a admin:
 --
 -- UPDATE public.profiles
 -- SET role = 'admin', name = 'Administrador'
--- WHERE id = (SELECT id FROM auth.users WHERE email = 'admin@ameicosmeticos.com.br');
+-- WHERE id = (SELECT id FROM auth.users WHERE email = 'othonsantanaoficial@gmail.com');
